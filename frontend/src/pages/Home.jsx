@@ -25,7 +25,6 @@ function Home() {
         </Link>
       </section>
           <div className="about-container">
-      {/* Decorative Background Circles */}
       <div className="circle top-right"></div>
       <div className="circle bottom-left"></div>
       

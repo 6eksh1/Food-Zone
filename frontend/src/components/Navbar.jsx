@@ -10,9 +10,11 @@ function NavBar()
        <img className="logo" src="logo.jpeg"></img>
        <div>FOOD ZONE</div>
      <div className="menu">
-        <Link to="/"><SiHomeadvisor />Home</Link>
-        <Link to="/Menu"><SiHomeadvisor />Menu</Link>
-        <Link to="/Contact"><RiContactsBook2Fill />Contact</Link>
+      <Link to="/">Home</Link>
+      <Link to="/menu">Menu</Link>
+      <Link to="/login">Login</Link>
+      <Link to="/payment">Payment</Link>
+      <Link to="/feedback">Feedback</Link>
         <SignedOut>
          <SignInButton />
          </SignedOut>

@@ -1,44 +1,37 @@
-import { createBrowserRouter, Outlet, RouterProvider } from "react-router";
+import { createBrowserRouter, Outlet, RouterProvider } from "react-router-dom";
+import Login from "./pages/Login";
 import Home from "./pages/Home";
 import NavBar from "./components/Navbar";
-import Body from "./pages/body";
-import Contact from "./pages/Contact";
 import Menu from "./pages/Menu";
+import Payment from "./pages/Payment";
+import Feedback from "./pages/Feedback";
 
-function App()
-{
-    function AppLayout()
+function App() {
+
+  function AppLayout() {
+    return (
+      <div>
+        <NavBar />
+        <Outlet />
+      </div>
+    );
+  }
+
+  const router = createBrowserRouter([
     {
-        return (<div>
-            <NavBar/>
-            <Outlet/>
-        </div>)
-    }
-    let a=createBrowserRouter([
-        {
-            path:"/",
-            element:<AppLayout/>,
-            children:[
-            {
+      path: "/",
+      element: <AppLayout />,
+      children: [
+        { path: "/", element: <Home /> },        
+        { path: "/menu", element: <Menu /> },      
+        { path: "/login", element: <Login /> },    
+        { path: "/payment", element: <Payment /> },
+        { path: "/feedback", element: <Feedback /> } 
+      ],
+    },
+  ]);
 
-                path:"/",
-                element:<Home/>
-            },
-            {
-                path:"/Contact",
-                element:<Contact/>
-            },
-            
-            {
-                path:"/Menu",
-                element:<Menu/>
-            }
-            ]
-        },
-       
-    ])
-    return <div>
-       <RouterProvider router={a}></RouterProvider>
-    </div>
+  return <RouterProvider router={router} />;
 }
+
 export default App;

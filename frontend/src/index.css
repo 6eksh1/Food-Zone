@@ -122,3 +122,89 @@ body {
   margin-top: 60px;
 }
 
+@media (max-width: 1024px) {
+  .head {
+    padding: 10px 20px;
+  }
+
+  .menu {
+    gap: 20px;
+  }
+
+  .menu a {
+    font-size: 1.1rem;
+  }
+
+  .menu-card {
+    width: 320px;
+  }
+}
+
+@media (max-width: 768px) {
+  .head {
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .logo {
+    width: 50px;
+    height: 50px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu a {
+    font-size: 1rem;
+  }
+
+  .home-container h2 {
+    font-size: 2rem;
+  }
+
+  .menu-list {
+    gap: 20px;
+  }
+
+  .menu-card {
+    width: 90%;
+  }
+
+  .menu-card img {
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-container {
+    padding: 30px 10px;
+  }
+
+  .home-container h2 {
+    font-size: 1.6rem;
+  }
+
+  .menu-card {
+    width: 100%;
+  }
+
+  .menu-card h3 {
+    font-size: 1.3rem;
+  }
+
+  .menu-card p {
+    font-size: 0.9rem;
+  }
+
+  .menu-card button {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .footer {
+    font-size: 0.9rem;
+  }
+}
